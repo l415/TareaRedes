@@ -1,0 +1,180 @@
+/* CSS hecho por un principiante de 14 años (Versión con colores normales) */
+
+body {
+  background-color: #eef2f5;
+  font-family: Arial, Helvetica, sans-serif; /* Ya no uso Comic Sans, ahora uso una normal */
+  color: #333;
+  margin: 0;
+  padding: 10px;
+}
+
+header {
+  background-color: #ffffff;
+  border: 2px solid #333;
+  padding: 15px;
+  margin-bottom: 20px;
+  text-align: center;
+  border-radius: 15px; /* ¡Descubrí los bordes redondeados! */
+  box-shadow: 5px 5px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  color: royalblue;
+  margin: 0;
+}
+
+.main-nav {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nav-link {
+  color: white;
+  background-color: #333;
+  padding: 8px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  background-color: #555;
+  text-decoration: underline;
+}
+
+.nav-link.active {
+  background-color: royalblue;
+}
+
+/* El area principal */
+.glass-panel {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+.tutorial-layout {
+  display: flex;
+  min-height: 400px;
+}
+
+@media (max-width: 700px) {
+  .tutorial-layout {
+    flex-direction: column;
+  }
+}
+
+/* El menú de pasos */
+.sidebar {
+  width: 180px;
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-right: 1px solid #ddd;
+}
+
+.step-btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: white;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+  font-size: 14px;
+}
+
+.step-btn:hover {
+  background-color: #eee;
+}
+
+.step-btn.active {
+  background-color: lightblue;
+  border-color: royalblue;
+  font-weight: bold;
+}
+
+.step-indicator {
+  display: none;
+}
+
+/* Contenido */
+.content-area {
+  flex: 1;
+  padding: 25px;
+}
+
+h2 {
+  color: #222;
+  border-bottom: 2px solid royalblue;
+  padding-bottom: 5px;
+}
+
+.code-block {
+  background-color: #2b2b2b;
+  color: #f8f8f2;
+  padding: 15px;
+  border-radius: 10px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  overflow-x: auto;
+  border: 2px solid #555;
+}
+
+.demo-box {
+  background-color: #fdfdfd;
+  border: 2px dashed #aaa;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.titulo-colorido {
+  color: crimson;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Botones de navegación abajo */
+.navigation-controls {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav-btn {
+  padding: 10px 20px;
+  background-color: royalblue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.nav-btn:hover {
+  background-color: darkblue;
+}
+
+.nav-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.note {
+  background-color: #e1f5fe;
+  padding: 10px;
+  border-left: 5px solid #03a9f4;
+  margin-top: 20px;
+  border-radius: 0 5px 5px 0;
+}
+
+/* Todo lo pro lo quito */
+.glow-orb, .react-logo-anim {
+  display: none;
+}
